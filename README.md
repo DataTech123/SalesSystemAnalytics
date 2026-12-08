@@ -4,7 +4,7 @@ In a real-world business environment, business systems such as ERP, CRM, sales, 
 intelligence platforms through ETL or ELT processes. These processes enable organizations to consolidate transactional data, establish data relationships, develop
 key performance indicators (KPIs), and analyze financial and operational performance.
 
-This Sales System Analytics project demonstrates just as is an example of transforming sales data into meaningful business insights using enterprise software,
+This Sales System Analytics project just demonstrates as is an example of transforming sales data into meaningful business insights using enterprise software,
 accounting principles, and analytical techniques to evaluate revenue, costs, profitability, and shipment performance, ultimately supporting operational efficiency
 and strategic business decision-making.
 
