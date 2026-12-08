@@ -12,7 +12,7 @@ and strategic business decision-making.
 ## Project Overview
 Developed an end-to-end business intelligence solution to analyze sales performance, operational costs, profitability, shipment volume, and regional sales trends.
 
-## Technologies Used
+## Software Used
 - Microsoft Visual Studio
 - SQL Server Integration Services (SSIS)
 - SQL Server Management Studio (SSMS)
